@@ -1,5 +1,5 @@
 import './App.css'
-import Etudiant from './Etudiants.jsx'
+import Etudiant from './Etudiant.jsx'
 
 const App = () => (
   <main>
